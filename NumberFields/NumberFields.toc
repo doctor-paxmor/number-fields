@@ -1,0 +1,9 @@
+## Interface: 16001
+## Title: Number Fields
+## Notes: Type an exact value into any options slider.
+## Author: doctor-paxmor
+## Version: 1.0.0
+## Category: Interface Enhancements
+## IconTexture: Interface\Icons\spell_mekkatorque_bot_redwrench
+
+NumberFields.lua
